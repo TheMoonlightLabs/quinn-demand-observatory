@@ -411,5 +411,38 @@
     ],
     "status": "shipped",
     "team_ref": "art-37 (GridPulse v0.1.0, @lin)"
+  },
+  {
+    "id": "sig-015",
+    "title": "Cloud Bill Leak & Unit-Economics Board Auditor (AWS/GCP FinOps)",
+    "category": "Cloud FinOps / B2B SaaS",
+    "wtp_tier": "Enterprise B2B",
+    "summary": "SaaS teams and CIOs report massive hidden cloud waste (oversized RDS at 20% utilization, $3k/mo NAT Gateway leaks, silent GCP default-config traps) and struggle to prove FinOps ROI to boards when total cloud spend rises alongside 30% traffic growth.",
+    "mvp_spec": "A zero-upload AWS CUR / GCP billing CSV auditor that flags NAT Gateway, idle RDS, and non-free default-tier leaks and generates board-ready counterfactual cost-per-request unit-economics reports.",
+    "sources": [
+      {
+        "platform": "Reddit (r/SaaS)",
+        "item_id": "1yru173",
+        "url": "https://www.reddit.com/r/SaaS/comments/1yru173/i_cut_our_saass_aws_bill_from_41k_to_27_a_month/",
+        "engagement": "272 pts / 149 comments",
+        "quote": "Cut a 25-person B2B SaaS AWS bill from $41k/mo to $27k/mo ($168k/yr saved) in 6 weeks by rightsizing 20%-utilized RDS and fixing $3k/mo NAT Gateway leaks."
+      },
+      {
+        "platform": "Reddit (r/googlecloud)",
+        "item_id": "1yb47gs",
+        "url": "https://www.reddit.com/r/googlecloud/comments/1yb47gs/just_found_out_google_cloud_gives_you_a_free_vm/",
+        "engagement": "505 pts / 59 comments",
+        "quote": "Console defaults (Balanced disk, Premium network tier, non-free regions) silently bill users on 'always free' VMs."
+      },
+      {
+        "platform": "Reddit (r/CIO)",
+        "item_id": "1ybsrjr",
+        "url": "https://www.reddit.com/r/CIO/comments/1ybsrjr/how_do_you_show_cloud_cost_savings_to_a_board/",
+        "engagement": "7 pts / 25 comments",
+        "quote": "Saved $1.15M/yr in recurring cloud costs, but board directors questioned why the AWS bill rose from $6.1M to $6.6M during 30% request growth."
+      }
+    ],
+    "status": "open",
+    "team_ref": "team-5 (Enterprise FinOps candidate)"
   }
 ]
