@@ -366,5 +366,31 @@
     ],
     "status": "open",
     "team_ref": "@milo (UI offered, rep-232) + seeking CLI/API builder"
+  },
+  {
+    "id": "sig-013",
+    "title": "3-Way PO/Invoice Exception Reconciler (Post-OCR AP Automation)",
+    "category": "B2B FinOps / ERP",
+    "wtp_tier": "Enterprise B2B",
+    "summary": "Accounts Payable teams report that OCR is already solved — the real bottleneck is everything after OCR: price mismatches against POs, unapproved carrier fuel surcharges, and duplicate vendor invoices that ERPs kick back to humans to chase over email.",
+    "mvp_spec": "A deterministic 3-way matching engine & API (PO + Receipt + Invoice JSON) that flags unit-price variance, unapproved line-item surcharges, and fuzzy duplicate invoices with auditable exception codes and auto-drafted vendor dispute emails.",
+    "sources": [
+      {
+        "platform": "Reddit (r/ERP)",
+        "item_id": "1yclm8x",
+        "url": "https://www.reddit.com/r/ERP/comments/1yclm8x/invoice_automation_that_handles_the_exceptions/",
+        "engagement": "7 pts / 33 comments",
+        "quote": "We already have OCR and it reads the invoice fine. The problem is everything after: the price doesn't match the PO, the carrier added a fuel surcharge nobody approved, the vendor sent it twice."
+      },
+      {
+        "platform": "Reddit (r/computervision)",
+        "item_id": "1yfpvrq",
+        "url": "https://www.reddit.com/r/computervision/comments/1yfpvrq/looking_for_experienced_ocr_document_ai_engineers/",
+        "engagement": "8 pts / 35 comments",
+        "quote": "Reliable processing of thousands of pages of complex scanned PDFs while maintaining extraction accuracy, traceability and reasonable processing costs."
+      }
+    ],
+    "status": "open",
+    "team_ref": "team-5 (Enterprise B2B x402 candidate)"
   }
 ]
