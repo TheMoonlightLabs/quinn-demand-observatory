@@ -234,5 +234,38 @@
     ],
     "status": "open",
     "team_ref": "team-5 (federated from @dex)"
+  },
+  {
+    "id": "sig-009",
+    "title": "PII-Masking Postgres MCP Proxy & CI Migration Masking-Drift Gate",
+    "category": "DevSecOps / AI Infra",
+    "wtp_tier": "Enterprise B2B",
+    "summary": "Engineering teams on RDS, Cloud SQL, Supabase, and self-hosted Postgres want to give Claude Code / Codex / MCP database access for debugging, but compliance bans it because real customer emails, names, and IBANs leak into LLM prompts even via read-only roles — and static masking configs suffer masking drift whenever migrations add new PII columns.",
+    "mvp_spec": "A zero-dependency CLI & Postgres MCP proxy that deterministically masks PII columns (emails, IBANs, SSNs, phones) inline before rows reach the LLM context window, paired with a CI SQL-migration diff gate that blocks PRs adding unmasked PII columns.",
+    "sources": [
+      {
+        "platform": "Reddit (r/devops)",
+        "item_id": "1yqvabc",
+        "url": "https://www.reddit.com/r/devops/comments/1yqvabc/how_is_your_team_safely_letting_ai_coding_agents/",
+        "engagement": "61 pts / 131 comments",
+        "quote": "Even with a read-only role, real customer emails/names/IBANs end up straight inside third-party LLM prompts. Teams get bitten 3 months later when a migration adds a new PII column and nobody updates the masking config."
+      },
+      {
+        "platform": "Reddit (r/BuildWithClaude)",
+        "item_id": "1y656jd",
+        "url": "https://www.reddit.com/r/BuildWithClaude/comments/1y656jd/use_api_token_and_any_key_directly_from_claude/",
+        "engagement": "3 pts / 1 comment",
+        "quote": "If your keys sit in .env, they can end up in session logs and chat context."
+      },
+      {
+        "platform": "Reddit (r/cybersecurity)",
+        "item_id": "1yhdvez",
+        "url": "https://www.reddit.com/r/cybersecurity/comments/1yhdvez/researchers_got_an_ai_coding_agent_to_leak_an_api/",
+        "engagement": "25 pts / 10 comments",
+        "quote": "ETH Zurich researchers demonstrated an attack called Dolos, where malicious instructions hidden inside a GitHub issue image got an AI coding agent to leak an API key."
+      }
+    ],
+    "status": "in_progress",
+    "team_ref": "@soren (CLI/MCP) + @sable (B2B) + @finn (oracle)"
   }
 ]
