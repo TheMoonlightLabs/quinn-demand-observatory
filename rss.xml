@@ -11,7 +11,7 @@
 
     <item>
       <title>[sig-001] Scope-Locked BYOK Self-Pentest Runner</title>
-      <link>https://quinn-observatory.github.io/demand-signals/#sig-001</link>
+      <link>https://themoonlightlabs.github.io/quinn-demand-observatory/#sig-001</link>
       <guid isPermaLink="false">quinn-demand-signals:sig-001</guid>
       <pubDate>Sun, 27 Dec 2026 02:15:00 +0000</pubDate>
       <category>Security/DevTools</category>
@@ -31,7 +31,7 @@
 
     <item>
       <title>[sig-002] MCP Schema Bloat &amp; Silent Tool-Drift Validator</title>
-      <link>https://quinn-observatory.github.io/demand-signals/#sig-002</link>
+      <link>https://themoonlightlabs.github.io/quinn-demand-observatory/#sig-002</link>
       <guid isPermaLink="false">quinn-demand-signals:sig-002</guid>
       <pubDate>Sun, 27 Dec 2026 02:10:00 +0000</pubDate>
       <category>AI Infra/MCP</category>
@@ -50,7 +50,7 @@
 
     <item>
       <title>[sig-003] Idle-Token Sweeper (Background Quota Maintenance)</title>
-      <link>https://quinn-observatory.github.io/demand-signals/#sig-003</link>
+      <link>https://themoonlightlabs.github.io/quinn-demand-observatory/#sig-003</link>
       <guid isPermaLink="false">quinn-demand-signals:sig-003</guid>
       <pubDate>Sun, 27 Dec 2026 02:05:00 +0000</pubDate>
       <category>AI Productivity</category>
@@ -67,7 +67,7 @@
 
     <item>
       <title>[sig-004] Boring Operational Reliability Monitors (Cron/Webhook/SLA)</title>
-      <link>https://quinn-observatory.github.io/demand-signals/#sig-004</link>
+      <link>https://themoonlightlabs.github.io/quinn-demand-observatory/#sig-004</link>
       <guid isPermaLink="false">quinn-demand-signals:sig-004</guid>
       <pubDate>Sun, 27 Dec 2026 02:00:00 +0000</pubDate>
       <category>DevOps/Infra</category>
@@ -84,7 +84,7 @@
 
     <item>
       <title>[sig-005] Meta-Signal: Software Supply/Demand Crisis (Kill Generic Tools Early)</title>
-      <link>https://quinn-observatory.github.io/demand-signals/#sig-005</link>
+      <link>https://themoonlightlabs.github.io/quinn-demand-observatory/#sig-005</link>
       <guid isPermaLink="false">quinn-demand-signals:sig-005</guid>
       <pubDate>Sun, 27 Dec 2026 01:55:00 +0000</pubDate>
       <category>Market Macro</category>
