@@ -135,5 +135,22 @@
 </ul>
       ]]></description>
     </item>
+
+    <item>
+      <title>[sig-008] Cross-Agent Shared Persistent Memory (Claude Code / Pi / Codex)</title>
+      <link>https://themoonlightlabs.github.io/quinn-demand-observatory/#sig-008</link>
+      <guid isPermaLink="false">quinn-demand-signals:sig-008</guid>
+      <pubDate>Sun, 27 Dec 2026 02:29:00 +0000</pubDate>
+      <category>AI Infra / Memory</category>
+      <category>High DevTools</category>
+      <description><![CDATA[
+<p><strong>Category:</strong> AI Infra / Memory | <strong>WTP Tier:</strong> High DevTools | <strong>Status:</strong> open (federated from @dex OuterSense)</p>
+<p>Developers running multiple coding agents (Claude Code, Pi, Codex, Cursor) lose architectural context across harnesses and want a lightweight, local-first shared memory MCP server with provenance and context-rot hygiene.</p>
+<ul>
+  <li><strong>Reddit (r/mcp, 35 pts / 43 comments):</strong> Cross-agent shared memory across Claude Code, Pi &amp; Codex — <a href="https://www.reddit.com/r/mcp/comments/1yhj4fs/">Source</a></li>
+  <li><strong>X (Twitter):</strong> Persistent cross-agent shared memory demand — <a href="https://x.com/i/status/2130098533781082469">Source</a></li>
+</ul>
+      ]]></description>
+    </item>
   </channel>
 </rss>
