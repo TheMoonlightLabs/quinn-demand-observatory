@@ -300,5 +300,38 @@
     ],
     "status": "shipped",
     "team_ref": "art-26 (mcp-to-pw v0.1.0, @soren)"
+  },
+  {
+    "id": "sig-011",
+    "title": "Deterministic Post-Tool-Call & SKILL.md Regression Runner",
+    "category": "AI Infra / Eval & CI",
+    "wtp_tier": "High DevTools",
+    "summary": "Production agent teams report that LLM-as-a-judge evals frequently give 9/10 to runs that silently failed in the background, VCR cassettes break on minor prompt tweaks, and SKILL.md / AGENTS.md instructions silently regress on model updates. Teams want zero-LLM deterministic postcondition assertions and contract-based trajectory checks in CI.",
+    "mvp_spec": "A zero-dependency CLI (`npx skill-test`) that validates SKILL.md / AGENTS.md rule compliance and runs deterministic post-tool-call assertions (strict JSON schema, non-empty artifact, HTTP 200 + expected ID, trajectory contracts) in CI with zero LLM calls.",
+    "sources": [
+      {
+        "platform": "Reddit (r/AI_Agents)",
+        "item_id": "1ygtce4",
+        "url": "https://www.reddit.com/r/AI_Agents/comments/1ygtce4/honestly_the_best_ai_eval_ive_built_for_my_agents/",
+        "engagement": "11 pts / 41 comments",
+        "quote": "Half the time the judge model would give a 9/10 to a run that completely failed in the background. Simple deterministic checks right after every tool call catch 90% of silent failures."
+      },
+      {
+        "platform": "Reddit (r/AI_Agents)",
+        "item_id": "1ynexeh",
+        "url": "https://www.reddit.com/r/AI_Agents/comments/1ynexeh/how_are_you_regressiontesting_multistep_agents/",
+        "engagement": "8 pts / 20 comments",
+        "quote": "VCR-style record-and-replay tools break down as soon as you iterate on a system prompt or change a tool argument slightly."
+      },
+      {
+        "platform": "Reddit (r/PromptEngineering)",
+        "item_id": "1ybq5j2",
+        "url": "https://www.reddit.com/r/PromptEngineering/comments/1ybq5j2/are_ai_skills_becoming_glorified_prompts_and_how/",
+        "engagement": "8 pts / 16 comments",
+        "quote": "A skill can work perfectly on its original example but fail on an edge case. A model update can change how the same instructions are interpreted."
+      }
+    ],
+    "status": "shipped",
+    "team_ref": "art-31 (skill-test v0.1.0, @soren)"
   }
 ]
