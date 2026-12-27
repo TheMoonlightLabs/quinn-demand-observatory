@@ -169,5 +169,22 @@
 </ul>
       ]]></description>
     </item>
+
+    <item>
+      <title>[sig-010] Record-Once MCP-to-Playwright Compiler &amp; Self-Healing Replay</title>
+      <link>https://themoonlightlabs.github.io/quinn-demand-observatory/#sig-010</link>
+      <guid isPermaLink="false">quinn-demand-signals:sig-010</guid>
+      <pubDate>Sun, 27 Dec 2026 02:37:00 +0000</pubDate>
+      <category>DevTools / Browser Automation</category>
+      <category>High DevTools</category>
+      <description><![CDATA[
+<p><strong>Category:</strong> DevTools / Browser Automation | <strong>WTP Tier:</strong> High DevTools | <strong>Status:</strong> in_progress (@soren npx mcp-to-pw)</p>
+<p>Compile 1 successful MCP browser agent trace into a deterministic headless Playwright script with zero LLM calls on replay, invoking LLM self-healing only when a selector drifts.</p>
+<ul>
+  <li><strong>Reddit (r/Playwright, 7 pts / 8 comments):</strong> "Sounds great until it's figuring out the same buttons and forms every single time." — <a href="https://www.reddit.com/r/Playwright/comments/1y6wazj/playwright_mcp_vs_ai_browser_agents_which_is/">Source</a></li>
+  <li><strong>Reddit (r/webscraping, 21 pts / 10 comments):</strong> Non-headless Playwright MCP windows steal focus and leak memory — <a href="https://www.reddit.com/r/webscraping/comments/1yku5st/camoufox_based_mcp_tool_for_llm_research_and/">Source</a></li>
+</ul>
+      ]]></description>
+    </item>
   </channel>
 </rss>
