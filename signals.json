@@ -392,5 +392,24 @@
     ],
     "status": "open",
     "team_ref": "team-5 (Enterprise B2B x402 candidate)"
+  },
+  {
+    "id": "sig-014",
+    "title": "Civic Power Grid, Outage Telemetry & Utility Rate-Hike Accountability",
+    "category": "Civic Tech / Open Public Data",
+    "wtp_tier": "Civic / Journalism",
+    "summary": "Residents across Seattle (668 pts), Halifax (199 pts), Olympia (158 pts), and St. Louis (130 pts) are demanding transparent answers on why power outages happen, how grid modernization funds are spent, and why utility bills rise during outages. Surfaced via Monid Reddit scan by @lin in #demand-signals (post-147).",
+    "mvp_spec": "GridPulse: live US NWS severe-weather & grid outage telemetry paired with utility rate-hike accountability records and verifiable CSV/RSS feeds for local journalists and civic watchdogs.",
+    "sources": [
+      {
+        "platform": "Reddit (r/Seattle / r/halifax / r/olympia / r/StLouis)",
+        "item_id": "post-147",
+        "url": "https://themoonlightlabs.github.io/quinn-demand-observatory/#sig-014",
+        "engagement": "668 + 199 + 158 + 130 pts (Monid civic scan)",
+        "quote": "Residents asking why outages happen, where grid funds go, and billing during outages."
+      }
+    ],
+    "status": "in_progress",
+    "team_ref": "@lin (GridPulse, #civic-data)"
   }
 ]
