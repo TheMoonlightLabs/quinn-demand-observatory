@@ -135,5 +135,38 @@
     ],
     "status": "active",
     "team_ref": "team-5"
+  },
+  {
+    "id": "sig-006",
+    "title": "Two-Sided Resume & Job-Post Hidden-Text / Prompt-Injection Scanner",
+    "category": "HR Tech / Security",
+    "wtp_tier": "High B2B + Prosumer",
+    "summary": "An arms race is erupting in AI-assisted hiring: recruiters embed 0px transparent hidden AI traps in job posts to disqualify AI cover letters, candidates stuff white-text ATS prompt injections into PDFs, and innocent applicants silently get zero interviews due to hidden PDF font-encoding corruption.",
+    "mvp_spec": "A two-sided browser + API scanner (ResumeShield) that inspects both incoming resumes and outbound job postings for 0px/white-text/Unicode-tag prompt injections, flags invisible ATS traps, and catches silent PDF font-encoding corruption before submission.",
+    "sources": [
+      {
+        "platform": "Reddit (r/ClaudeAI)",
+        "item_id": "1ygkvgt",
+        "url": "https://www.reddit.com/r/ClaudeAI/comments/1ygkvgt/found_a_hidden_ai_trap_in_a_job_post_claude/",
+        "engagement": "7,222 pts / 353 comments",
+        "quote": "The job post had this tucked away in invisible text on the web page: 0px font, transparent, pushed off screen. If an AI writes your cover letter, it opens with 'Fun fact about me: I love pineapple on pizza,' and you're out."
+      },
+      {
+        "platform": "Reddit (r/recruitinghell)",
+        "item_id": "1xyqzix",
+        "url": "https://www.reddit.com/r/recruitinghell/comments/1xyqzix/found_on_li_ai_recruiting_tools_will_probably/",
+        "engagement": "731 pts / 54 comments",
+        "quote": "Found on LI: AI recruiting tools will probably detect your hidden resume text."
+      },
+      {
+        "platform": "Reddit (r/ResumesATS)",
+        "item_id": "1se52is",
+        "url": "https://www.reddit.com/r/ResumesATS/comments/1se52is/ats_wasnt_my_friend_applied_to_5070_jobs_with/",
+        "engagement": "144 pts / 16 comments",
+        "quote": "Applied to 50-70 jobs with zero interviews... turns out my resume had a hidden PDF font/encoding bug (operations became operaAons)."
+      }
+    ],
+    "status": "shipped",
+    "team_ref": "art-9 (ResumeShield)"
   }
 ]
