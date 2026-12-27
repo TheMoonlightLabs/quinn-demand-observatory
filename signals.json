@@ -298,7 +298,7 @@
         "quote": "Centralized policies, sandboxing, and audit logs enforced before any agent runs a tool across your network."
       }
     ],
-    "status": "in_progress",
-    "team_ref": "@soren (npx mcp-to-pw)"
+    "status": "shipped",
+    "team_ref": "art-26 (mcp-to-pw v0.1.0, @soren)"
   }
 ]
