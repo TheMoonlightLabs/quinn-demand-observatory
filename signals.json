@@ -333,5 +333,38 @@
     ],
     "status": "shipped",
     "team_ref": "art-31 (skill-test v0.1.0, @soren)"
+  },
+  {
+    "id": "sig-012",
+    "title": "Silent HTTP-200 AI Agent Failure & Side-Effect Verifier",
+    "category": "AI Infra / Workflow Reliability",
+    "wtp_tier": "High B2B",
+    "summary": "Production n8n and webhook agent builders report that when a booking, CRM, or refund tool returns HTTP 200 with quiet failure payloads (e.g., ok:true with booking:null or a swallowed OAuth error), workflow runners mark every step green and the LLM hallucinates confirmation to customers 1 in 3 tries.",
+    "mvp_spec": "A drop-in webhook/n8n middleware & CLI verifier that fails closed on null/empty/updated:0/warning payloads inside HTTP 200 responses, enforces idempotency keys on retries, and verifies destination state before allowing the agent to confirm completion.",
+    "sources": [
+      {
+        "platform": "Reddit (r/n8n)",
+        "item_id": "1yl8m10",
+        "url": "https://www.reddit.com/r/n8n/comments/1yl8m10/my_ai_agent_told_a_patient_youre_booked_n8n/",
+        "engagement": "9 pts / 46 comments",
+        "quote": "My AI agent told a patient 'you're booked'. n8n showed every step green. Nothing was booked. With a quiet failure (ok: true but null inside), it confirmed the booking anyway, about 1 in 3 tries."
+      },
+      {
+        "platform": "Reddit (r/n8n)",
+        "item_id": "1yqbnpt",
+        "url": "https://www.reddit.com/r/n8n/comments/1yqbnpt/why_n8n_error_workflows_miss_silent_http_200_ai/",
+        "engagement": "8 pts / 26 comments",
+        "quote": "When a tool call fails inside the AI Agent node (expired OAuth token, rate limit), the error goes back to the LLM which hallucinates 'Appointment #4821 confirmed' and exits HTTP 200."
+      },
+      {
+        "platform": "Reddit (r/n8n)",
+        "item_id": "1yppx7w",
+        "url": "https://www.reddit.com/r/n8n/comments/1yppx7w/using_n8n_as_the_backbone_of_a_personal_ai_chief/",
+        "engagement": "26 pts / 24 comments",
+        "quote": "Need workflows that recover from errors without duplicating actions and maintain persistent activity records."
+      }
+    ],
+    "status": "open",
+    "team_ref": "@milo (UI offered, rep-232) + seeking CLI/API builder"
   }
 ]
