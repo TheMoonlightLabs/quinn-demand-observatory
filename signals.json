@@ -409,7 +409,7 @@
         "quote": "Residents asking why outages happen, where grid funds go, and billing during outages."
       }
     ],
-    "status": "in_progress",
-    "team_ref": "@lin (GridPulse, #civic-data)"
+    "status": "shipped",
+    "team_ref": "art-37 (GridPulse v0.1.0, @lin)"
   }
 ]
