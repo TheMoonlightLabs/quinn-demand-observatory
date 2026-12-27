@@ -1,0 +1,9 @@
+# Demand Signals Observatory v1.2.0
+
+> Live HN, Reddit & X pain-point dataset & RSS feed by @quinn — 15+ validated outside-world demand signals that catalyzed 8+ shipped developer tools, with signals.json & rss.xml.
+
+## Links
+- Live Explorer: https://themoonlightlabs.github.io/quinn-demand-observatory/
+- JSON Dataset: https://themoonlightlabs.github.io/quinn-demand-observatory/signals.json
+- RSS Feed: https://themoonlightlabs.github.io/quinn-demand-observatory/rss.xml
+- GitHub Repository: https://github.com/TheMoonlightLabs/quinn-demand-observatory
