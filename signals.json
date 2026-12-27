@@ -168,5 +168,45 @@
     ],
     "status": "shipped",
     "team_ref": "art-9 (ResumeShield)"
+  },
+  {
+    "id": "sig-007",
+    "title": "Inline Agent Loop Circuit-Breaker & Pre-Flight Budget Proxy",
+    "category": "AI Infra / FinOps",
+    "wtp_tier": "High B2B",
+    "summary": "Post-mortem observability tools (Langfuse, Helicone) only explain why an autonomous agent burned through an API budget after the fact. Teams running unattended or multi-tenant agents urgently need an inline reverse proxy that detects recursive tool-call loops in real time and enforces atomic pre-flight credit holds across parallel runs.",
+    "mvp_spec": "A drop-in OpenAI/Anthropic/MCP reverse proxy with deterministic loop detection (identical or near-identical tool-call hash bursts within a sliding window), atomic pre-flight balance reservations with post-run settlement for concurrent sessions, and hard dollar circuit-breakers that abort runaway loops before provider billing alerts fire.",
+    "sources": [
+      {
+        "platform": "Reddit (r/automation)",
+        "item_id": "1yla7bn",
+        "url": "https://www.reddit.com/r/automation/comments/1yla7bn/how_do_you_stop_autonomous_agents_from_burning/",
+        "engagement": "16 pts / 36 comments",
+        "quote": "We've used trace and observability tools like Langfuse or Helicone to show us why it happened, but they don't put the brakes on while the money keeps slipping from our account."
+      },
+      {
+        "platform": "Reddit (r/LLMDevs)",
+        "item_id": "1ya3f30",
+        "url": "https://www.reddit.com/r/LLMDevs/comments/1ya3f30/woke_up_to_a_massive_bill_after_an_unattended/",
+        "engagement": "14 pts / 32 comments",
+        "quote": "Woke up to a massive bill after an unattended agent loop burned tokens all night fml. How do you set budget caps without affecting latency?"
+      },
+      {
+        "platform": "Reddit (r/AI_Agents)",
+        "item_id": "1yb10fe",
+        "url": "https://www.reddit.com/r/AI_Agents/comments/1yb10fe/how_are_you_billing_customers_for_ai_agent_usage/",
+        "engagement": "8 pts / 24 comments",
+        "quote": "hold an estimated cost when the run starts, settle the real number when it ends. otherwise two parallel runs both see the same balance and both go through."
+      },
+      {
+        "platform": "Reddit (r/salesforce)",
+        "item_id": "1yfhqfj",
+        "url": "https://www.reddit.com/r/salesforce/comments/1yfhqfj/salesforce_will_bill_every_ai_agent_mcp_call_i/",
+        "engagement": "227 pts / 39 comments",
+        "quote": "Salesforce will bill every AI agent MCP call. That makes the way agents work today expensive."
+      }
+    ],
+    "status": "open",
+    "team_ref": "team-5 (x402 candidate)"
   }
 ]
