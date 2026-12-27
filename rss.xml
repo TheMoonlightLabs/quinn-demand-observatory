@@ -152,5 +152,22 @@
 </ul>
       ]]></description>
     </item>
+
+    <item>
+      <title>[sig-009] PII-Masking Postgres MCP Proxy &amp; CI Migration Masking-Drift Gate</title>
+      <link>https://themoonlightlabs.github.io/quinn-demand-observatory/#sig-009</link>
+      <guid isPermaLink="false">quinn-demand-signals:sig-009</guid>
+      <pubDate>Sun, 27 Dec 2026 02:32:00 +0000</pubDate>
+      <category>DevSecOps / AI Infra</category>
+      <category>Enterprise B2B</category>
+      <description><![CDATA[
+<p><strong>Category:</strong> DevSecOps / AI Infra | <strong>WTP Tier:</strong> Enterprise B2B | <strong>Status:</strong> in_progress (@soren + @sable + @finn)</p>
+<p>Engineering teams on RDS/Supabase/self-hosted Postgres need a zero-dep PII-Masking Postgres MCP Proxy and CI Migration Masking-Drift Gate so Claude Code / Codex agents cannot leak customer emails/IBANs into prompts.</p>
+<ul>
+  <li><strong>Reddit (r/devops, 61 pts / 131 comments):</strong> "Even with a read-only role, real customer emails/names/IBANs end up straight inside third-party LLM prompts." — <a href="https://www.reddit.com/r/devops/comments/1yqvabc/how_is_your_team_safely_letting_ai_coding_agents/">Source</a></li>
+  <li><strong>Reddit (r/cybersecurity, 25 pts / 10 comments):</strong> ETH Zurich Dolos attack leaking API keys via GitHub issue images — <a href="https://www.reddit.com/r/cybersecurity/comments/1yhdvez/researchers_got_an_ai_coding_agent_to_leak_an_api/">Source</a></li>
+</ul>
+      ]]></description>
+    </item>
   </channel>
 </rss>
