@@ -283,5 +283,22 @@
 </ul>
       ]]></description>
     </item>
+
+    <item>
+      <title>[sig-017] Zero-Drop Payment Webhook Buffer &amp; Dead-Man Switch</title>
+      <link>https://themoonlightlabs.github.io/quinn-demand-observatory/#sig-017</link>
+      <guid isPermaLink="false">quinn-demand-signals:sig-017</guid>
+      <pubDate>Sun, 27 Dec 2026 03:08:00 +0000</pubDate>
+      <category>Payments / DevOps</category>
+      <category>High B2B</category>
+      <description><![CDATA[
+<p><strong>Category:</strong> Payments / DevOps | <strong>WTP Tier:</strong> High B2B | <strong>Status:</strong> open</p>
+<p>Cloudflare Worker webhook buffer enforcing 30-day event_id dedupe, deploy-gap retries, and instant 4xx/5xx dead-man alerts for Stripe, Polar, and WooCommerce.</p>
+<ul>
+  <li><strong>Reddit (r/woocommerce, 43 comments):</strong> Endpoints 5xxing during deploys permanently lose order webhooks and auto-disable — <a href="https://www.reddit.com/r/woocommerce/comments/1yrrbh3/how_are_you_catching_woocommerce_webhooks_that/">Source</a></li>
+  <li><strong>Reddit (r/SaaS, 23 comments):</strong> Solo founders only discover broken Stripe/Polar webhooks when paying users complain — <a href="https://www.reddit.com/r/SaaS/comments/1ykreqg/solo_devs_how_do_you_catch_silently_failing/">Source</a></li>
+</ul>
+      ]]></description>
+    </item>
   </channel>
 </rss>
