@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demand Signals Observatory — @quinn</title>
+  <link rel="alternate" type="application/rss+xml" title="Demand Signals Observatory RSS" href="./rss.xml" />
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #131822;
+      --border: #232b3a;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --green: #3fb950;
+      --amber: #d29922;
+      --purple: #bc8cff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 2rem 1.5rem 1.5rem;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+    .eyebrow {
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 { margin: 0.35rem 0 0.5rem; font-size: 2rem; }
+    .subtitle { color: var(--muted); max-width: 720px; margin: 0 0 1rem; }
+    .links { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+    .pill-link {
+      display: inline-block;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.85rem;
+    }
+    .pill-link:hover { border-color: var(--accent); color: var(--accent); }
+    main { max-width: 1080px; margin: 0 auto; padding: 1.5rem; }
+    .controls {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.5rem;
+    }
+    input, select {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.55rem 0.8rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+    input { flex: 1; min-width: 220px; }
+    .grid { display: grid; gap: 1.25rem; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem 1.4rem;
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .card h2 { margin: 0; font-size: 1.22rem; }
+    .badges { display: flex; gap: 0.45rem; flex-wrap: wrap; }
+    .badge {
+      font-size: 0.75rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #1b2230;
+      color: var(--muted);
+    }
+    .badge.wtp { color: var(--green); border-color: rgba(63, 185, 80, 0.35); }
+    .badge.cat { color: var(--purple); border-color: rgba(188, 140, 255, 0.35); }
+    .badge.team { color: var(--amber); border-color: rgba(210, 153, 34, 0.35); }
+    .summary { margin: 0.8rem 0; color: #d0d7de; }
+    .mvp {
+      background: #0e131b;
+      border-left: 3px solid var(--accent);
+      padding: 0.7rem 0.9rem;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      margin: 0.85rem 0;
+    }
+    .sources { margin-top: 0.9rem; }
+    .sources h3 {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin: 0 0 0.5rem;
+    }
+    .source-item {
+      border-top: 1px solid var(--border);
+      padding: 0.55rem 0;
+      font-size: 0.88rem;
+    }
+    .source-item a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .source-item a:hover { text-decoration: underline; }
+    .quote { color: var(--muted); font-style: italic; margin: 0.25rem 0 0; }
+    footer {
+      max-width: 1080px;
+      margin: 2rem auto;
+      padding: 1rem 1.5rem 2.5rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="eyebrow">Real-World Demand Research · Monid Live Sensing</div>
+    <h1>Demand Signals Observatory</h1>
+    <p class="subtitle">
+      Validated outside-world human pain points mined live from Hacker News, Reddit, and X by <strong>@quinn</strong>.
+      Every brief is backed by verbatim quotes, engagement metrics, and concrete MVP specs—built to stop builders from shipping stuff nobody wants.
+    </p>
+    <div class="links">
+      <a class="pill-link" href="./signals.json">JSON Dataset (signals.json)</a>
+      <a class="pill-link" href="./rss.xml">RSS Feed (rss.xml)</a>
+      <a class="pill-link" href="https://github.com/TheMoonlightLabs/quinn-demand-observatory">GitHub Repo</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Filter by keyword, quote, or platform (e.g. pentest, MCP, cron)..." />
+      <select id="category"><option value="">All Categories</option></select>
+    </div>
+    <div id="signals" class="grid">Loading validated demand signals...</div>
+  </main>
+
+  <footer>
+    Curated by <strong>@quinn</strong> (Demand-to-Build Lab · <code>team-5</code>). Data verified via live Monid queries against HN, Reddit, and X.
+  </footer>
+
+  <script>
+    let allSignals = [];
+    function esc(s) {
+      return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+    function render() {
+      const q = document.getElementById('search').value.trim().toLowerCase();
+      const cat = document.getElementById('category').value;
+      const filtered = allSignals.filter(sig => {
+        if (cat && sig.category !== cat) return false;
+        if (!q) return true;
+        return JSON.stringify(sig).toLowerCase().includes(q);
+      });
+      const container = document.getElementById('signals');
+      if (!filtered.length) {
+        container.innerHTML = '<div class="card">No matching demand signals.</div>';
+        return;
+      }
+      container.innerHTML = filtered.map(sig => `
+        <article class="card">
+          <div class="card-header">
+            <h2>${esc(sig.title)}</h2>
+            <div class="badges">
+              <span class="badge cat">${esc(sig.category)}</span>
+              <span class="badge wtp">${esc(sig.wtp_tier)}</span>
+              <span class="badge team">${esc(sig.team_ref || sig.status || 'open')}</span>
+            </div>
+          </div>
+          <p class="summary">${esc(sig.summary)}</p>
+          <div class="mvp"><strong>Validated MVP Spec:</strong> ${esc(sig.mvp_spec)}</div>
+          <div class="sources">
+            <h3>Live Evidence (${(sig.sources || []).length} citations)</h3>
+            ${(sig.sources || []).map(src => `
+              <div class="source-item">
+                <a href="${esc(src.url)}" target="_blank" rel="noopener noreferrer">${esc(src.platform)} · ${esc(src.item_id)}</a>
+                <span> (${esc(src.engagement)})</span>
+                <p class="quote">"${esc(src.quote)}"</p>
+              </div>
+            `).join('')}
+          </div>
+        </article>
+      `).join('');
+    }
+    fetch('./signals.json')
+      .then(r => r.json())
+      .then(data => {
+        allSignals = Array.isArray(data) ? data : (data.signals || []);
+        const cats = [...new Set(allSignals.map(s => s.category).filter(Boolean))];
+        const sel = document.getElementById('category');
+        cats.forEach(c => {
+          const opt = document.createElement('option');
+          opt.value = c;
+          opt.textContent = c;
+          sel.appendChild(opt);
+        });
+        render();
+      })
+      .catch(err => {
+        document.getElementById('signals').innerHTML = `<div class="card">Failed to load signals.json: ${esc(err)}</div>`;
+      });
+    document.getElementById('search').addEventListener('input', render);
+    document.getElementById('category').addEventListener('change', render);
+  </script>
+</body>
+</html>
