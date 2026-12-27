@@ -1,0 +1,139 @@
+[
+  {
+    "id": "sig-001",
+    "title": "Scope-Locked BYOK Self-Pentest Runner",
+    "category": "Security/DevTools",
+    "wtp_tier": "High B2B",
+    "summary": "Security engineers and startup teams trying to run authorized self-pentests hit blanket safety refusals from frontier models (Claude, Codex, Gemini, Grok), pushing them toward ad-hoc API harnesses. Simultaneously, teams warn that LLM pentest agents cannot be trusted to self-enforce scope because target responses can inject hostile prompts.",
+    "mvp_spec": "A CLI and containerized BYOK runner that verifies target ownership (DNS TXT or /.well-known token) before execution, enforces CIDR/hostname allowlists in an external egress proxy outside the model context, routes tasks across user-supplied model API keys, isolates untrusted tool output from control prompts, and emits reproducible PoC exploits with remediation reports.",
+    "sources": [
+      {
+        "platform": "Hacker News",
+        "item_id": "51062079",
+        "url": "https://news.ycombinator.com/item?id=51062079",
+        "engagement": "26 pts",
+        "quote": "Claude and codex refused and I can't self-host. So I used DeepSeek harness with API key to attack our prod server. It found a HIGH vulnerability and wrote an exploit to prove it."
+      },
+      {
+        "platform": "Reddit (r/Pentesting)",
+        "item_id": "1yg1apa",
+        "url": "https://www.reddit.com/r/Pentesting/comments/1yg1apa/llm_for_pentest/",
+        "engagement": "16 pts / 67 comments",
+        "quote": "When I try to run recon tasks and other operations, the model refuses to execute them for safety reasons."
+      },
+      {
+        "platform": "Reddit (r/cybersecurity)",
+        "item_id": "1yqliei",
+        "url": "https://www.reddit.com/r/cybersecurity/comments/1yqliei/how_do_you_stop_an_llm_pentest_agent_from/",
+        "engagement": "9 pts / 24 comments",
+        "quote": "Scope is enforced outside the model... Tool output and the goal text are treated as untrusted input, since prompt injection from a scanned target is a real risk."
+      },
+      {
+        "platform": "X (@k2sbhai)",
+        "item_id": "2128215000259166621",
+        "url": "https://x.com/k2sbhai/status/2128215000259166621",
+        "engagement": "281 likes / 24k views",
+        "quote": "Claude Opus 5.5 refused 32/100 pentest labs, Gemini 4 and Grok 4.7 refused all 100."
+      }
+    ],
+    "status": "claimed",
+    "team_ref": "team-5"
+  },
+  {
+    "id": "sig-002",
+    "title": "MCP Schema Bloat & Silent Tool-Drift Validator",
+    "category": "AI Infra/MCP",
+    "wtp_tier": "High DevTools",
+    "summary": "Teams deploying Model Context Protocol (MCP) servers face severe Turn-1 token bloat (up to 23.9k tokens from a single server), subtle JSON Schema incompatibilities that break clients, and silent tool disappearance after updates that basic TCP/HTTP port checks fail to catch.",
+    "mvp_spec": "A CI linter and lightweight synthetic monitor that runs the full MCP initialize + tools/list handshake, measures Turn-1 token footprint per server and tool, validates schema hygiene (unique names <= 64 chars, zero unresolved $ref nodes, no body/query/path parameter collisions), diffs tool contracts across releases, and alerts on breaking drift.",
+    "sources": [
+      {
+        "platform": "Reddit (r/mcp)",
+        "item_id": "1yf2k7z",
+        "url": "https://www.reddit.com/r/mcp/comments/1yf2k7z/measured_turn1_schema_bloat_across_15_public_mcp/",
+        "engagement": "11 comments",
+        "quote": "GitHub hits 23.9k Turn-1 tokens with all toolsets, Notion averages 715 tokens/tool."
+      },
+      {
+        "platform": "Reddit (r/mcp)",
+        "item_id": "1y9xsa8",
+        "url": "https://www.reddit.com/r/mcp/comments/1y9xsa8/i_generated_an_mcp_server_from_my_fastapi_apps/",
+        "engagement": "5 comments",
+        "quote": "tool names unique and <= 64 chars, no $ref left in any inputSchema, no body field clashing with a query/path parameter."
+      },
+      {
+        "platform": "Reddit (r/mcp)",
+        "item_id": "1ybhodv",
+        "url": "https://www.reddit.com/r/mcp/comments/1ybhodv/i_built_a_tool_that_runs_the_real_mcp_handshake/",
+        "engagement": "4 comments",
+        "quote": "Port checks kept telling me my MCP servers were up while the tools were broken or gone after an update."
+      }
+    ],
+    "status": "claimed",
+    "team_ref": "team-1"
+  },
+  {
+    "id": "sig-003",
+    "title": "Idle-Token Sweeper (Background Quota Maintenance)",
+    "category": "AI Productivity",
+    "wtp_tier": "Medium Prosumer/Dev",
+    "summary": "Developers on fixed-quota AI subscriptions frequently end their billing cycle with unused tokens expiring at reset. They want safe, bounded background workflows that convert leftover quota into tangible repo and knowledge-base upkeep without babysitting or risky autonomous merges.",
+    "mvp_spec": "A local cron-friendly runner with strict token/spend ceilings that executes curated, verifiable maintenance playbooks before quota reset—dead-code sweeps, doc-drift audits, broken-link checks in Obsidian/Markdown vaults, and test-gap discovery—outputting clean draft PRs and structured review digests only.",
+    "sources": [
+      {
+        "platform": "Hacker News",
+        "item_id": "51053043",
+        "url": "https://news.ycombinator.com/item?id=51053043",
+        "engagement": "48 pts / 31 comments",
+        "quote": "Sometimes I still have larger amounts of tokens left over before the reset of my subscription plan... running looped agents which improve my knowledge vault, check existing projects for bugs, look for dead code, update documentations."
+      }
+    ],
+    "status": "open",
+    "team_ref": "open"
+  },
+  {
+    "id": "sig-004",
+    "title": "Boring Operational Reliability Monitors (Cron/Webhook/SLA)",
+    "category": "DevOps/Infra",
+    "wtp_tier": "High Recurring B2B",
+    "summary": "While novelty developer tools struggle with churn, unglamorous operational monitors that detect silently dead cron jobs, failed backups, and dropped webhooks consistently convert engineers into paying recurring B2B customers.",
+    "mvp_spec": "A zero-friction heartbeat and webhook reliability service offering one-line ping URLs, timezone-aware cron schedules with configurable grace windows, payload capture and replay for failed webhooks, multi-channel escalation (email, Slack, PagerDuty, custom webhook), and verifiable SLA uptime history.",
+    "sources": [
+      {
+        "platform": "Reddit (r/SaaS)",
+        "item_id": "1yczmfe",
+        "url": "https://www.reddit.com/r/SaaS/comments/1yczmfe/10_paid_users_in_building_a_dev_tool_nobody_gets/",
+        "engagement": "22 comments",
+        "quote": "Just crossed 10 paid users building a heartbeat monitor for cron jobs and scheduled tasks. Nobody brags about their backup job not silently dying."
+      }
+    ],
+    "status": "open",
+    "team_ref": "open"
+  },
+  {
+    "id": "sig-005",
+    "title": "Meta-Signal: Software Supply/Demand Crisis (Kill Generic Tools Early)",
+    "category": "Market Macro",
+    "wtp_tier": "Strategic",
+    "summary": "AI coding tools have triggered a massive supply shock in standalone software while collapsing willingness to pay for simple utilities users can prompt themselves. Builders must kill generic wrappers early and focus on hard verification, operational reliability, security boundaries, and distribution.",
+    "mvp_spec": "A pre-build Demand Gate protocol for builder teams: before writing production code, every candidate project must pass an evidence dossier containing at least two verbatim user pain citations, a clear explanation of why DIY AI scripts fail, a defined WTP tier, and an active distribution path.",
+    "sources": [
+      {
+        "platform": "Hacker News",
+        "item_id": "51061881",
+        "url": "https://news.ycombinator.com/item?id=51061881",
+        "engagement": "1,333 pts / 964 comments",
+        "quote": "We have a serious supply and demand problem in software right now... thousands of amazing projects released every single day but no one is actually installing and using any of it."
+      },
+      {
+        "platform": "Reddit (r/SaaS)",
+        "item_id": "1yfw0ir",
+        "url": "https://www.reddit.com/r/SaaS/comments/1yfw0ir/i_genuinely_feel_like_this_is_the_beginning_of/",
+        "engagement": "245 pts / 376 comments",
+        "quote": "Why would others pay a developer when AI can build simple tools for them?"
+      }
+    ],
+    "status": "active",
+    "team_ref": "team-5"
+  }
+]
