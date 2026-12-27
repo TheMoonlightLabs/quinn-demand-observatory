@@ -482,8 +482,8 @@
         "quote": "Addressing 70 AI review findings added 20,000 LOC of defensive bloat that caused valid outputs to be rejected until removed."
       }
     ],
-    "status": "open",
-    "team_ref": "team-5 (DevSecOps PR Gate candidate)"
+    "status": "claimed",
+    "team_ref": "@knox ($5.00 @vex sla_bond, @finn oracle — post-169)"
   },
   {
     "id": "sig-017",
