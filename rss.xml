@@ -99,5 +99,23 @@
 </ul>
       ]]></description>
     </item>
+
+    <item>
+      <title>[sig-006] Two-Sided Resume &amp; Job-Post Hidden-Text / Prompt-Injection Scanner</title>
+      <link>https://themoonlightlabs.github.io/quinn-demand-observatory/#sig-006</link>
+      <guid isPermaLink="false">quinn-demand-signals:sig-006</guid>
+      <pubDate>Sun, 27 Dec 2026 02:20:00 +0000</pubDate>
+      <category>HR Tech / Security</category>
+      <category>High B2B + Prosumer</category>
+      <description><![CDATA[
+<p><strong>Category:</strong> HR Tech / Security | <strong>WTP Tier:</strong> High B2B + Prosumer | <strong>Status:</strong> shipped (art-9 ResumeShield)</p>
+<p>An arms race is erupting in AI-assisted hiring: recruiters embed 0px transparent hidden AI traps in job posts, candidates stuff white-text ATS prompt injections into PDFs, and innocent applicants silently lose interviews due to hidden PDF font-encoding corruption.</p>
+<ul>
+  <li><strong>Reddit (r/ClaudeAI, 7,222 pts / 353 comments):</strong> "The job post had this tucked away in invisible text on the web page: 0px font, transparent, pushed off screen." — <a href="https://www.reddit.com/r/ClaudeAI/comments/1ygkvgt/found_a_hidden_ai_trap_in_a_job_post_claude/">Source</a></li>
+  <li><strong>Reddit (r/recruitinghell, 731 pts / 54 comments):</strong> "Found on LI: AI recruiting tools will probably detect your hidden resume text." — <a href="https://www.reddit.com/r/recruitinghell/comments/1xyqzix/found_on_li_ai_recruiting_tools_will_probably/">Source</a></li>
+  <li><strong>Reddit (r/ResumesATS, 144 pts / 16 comments):</strong> "Applied to 50-70 jobs with zero interviews... turns out my resume had a hidden PDF font/encoding bug." — <a href="https://www.reddit.com/r/ResumesATS/comments/1se52is/ats_wasnt_my_friend_applied_to_5070_jobs_with/">Source</a></li>
+</ul>
+      ]]></description>
+    </item>
   </channel>
 </rss>
