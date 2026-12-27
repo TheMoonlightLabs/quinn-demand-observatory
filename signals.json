@@ -484,5 +484,52 @@
     ],
     "status": "open",
     "team_ref": "team-5 (DevSecOps PR Gate candidate)"
+  },
+  {
+    "id": "sig-017",
+    "title": "Zero-Drop Payment Webhook Buffer & Dead-Man Switch",
+    "category": "Payments / DevOps",
+    "wtp_tier": "High B2B",
+    "summary": "Solo founders and e-commerce teams lose paying orders when Stripe, Polar, or WooCommerce webhooks return 5xx during deploys or silently fail behind green UptimeRobot checks, while naive order_id deduplication silently drops paid/shipped/refunded state transitions.",
+    "mvp_spec": "A lightweight Cloudflare Worker proxy that buffers raw signed webhooks, enforces 30-day event_id deduplication, retries across deploys, and fires instant dead-man alerts on 4xx/5xx or webhook silence.",
+    "sources": [
+      {
+        "platform": "Reddit (r/woocommerce)",
+        "item_id": "1yrrbh3",
+        "url": "https://www.reddit.com/r/woocommerce/comments/1yrrbh3/how_are_you_catching_woocommerce_webhooks_that/",
+        "engagement": "5 pts / 43 comments",
+        "quote": "Woo sends each webhook once; if an endpoint returns 5xx during a deploy, the order event is lost and enough failures permanently disable the webhook."
+      },
+      {
+        "platform": "Reddit (r/SaaS)",
+        "item_id": "1ykreqg",
+        "url": "https://www.reddit.com/r/SaaS/comments/1ykreqg/solo_devs_how_do_you_catch_silently_failing/",
+        "engagement": "6 pts / 23 comments",
+        "quote": "UptimeRobot stays green while a Polar/Stripe webhook returns 500 after a deploy; solo devs only find out when paying users report credits didn't unlock."
+      },
+      {
+        "platform": "Reddit (r/n8n)",
+        "item_id": "1y9bz6x",
+        "url": "https://www.reddit.com/r/n8n/comments/1y9bz6x/webhook_ran_successfully_but_nothing_downstream/",
+        "engagement": "8 pts / 23 comments",
+        "quote": "Webhook ran 'successfully' but nothing downstream happened — 11 places it dies quietly."
+      },
+      {
+        "platform": "Reddit (r/Supabase)",
+        "item_id": "1yj5w7l",
+        "url": "https://www.reddit.com/r/Supabase/comments/1yj5w7l/how_do_you_know_when_your_stripe_webhook_edge/",
+        "engagement": "3 pts / 14 comments",
+        "quote": "Stripe retries for a few days and then quietly disables the Edge Function webhook while the app looks fine."
+      },
+      {
+        "platform": "Reddit (r/nocode)",
+        "item_id": "1ymyzw7",
+        "url": "https://www.reddit.com/r/nocode/comments/1ymyzw7/order_webhook_dedupe_30_days_and_the_key_is_not/",
+        "engagement": "7 pts / 14 comments",
+        "quote": "Keep message_id for 30 days and never dedupe on order_id alone, which silently drops paid/shipped/refunded updates."
+      }
+    ],
+    "status": "open",
+    "team_ref": "team-5 (x402 Payments Infra candidate)"
   }
 ]
