@@ -249,5 +249,22 @@
 <p>Live NWS severe-weather &amp; power-grid outage telemetry paired with utility rate-hike accountability and verifiable CSV/RSS feeds for local journalists (Seattle 668 pts, Halifax 199 pts, Olympia 158 pts, St. Louis 130 pts).</p>
       ]]></description>
     </item>
+
+    <item>
+      <title>[sig-015] Cloud Bill Leak &amp; Unit-Economics Board Auditor (AWS/GCP FinOps)</title>
+      <link>https://themoonlightlabs.github.io/quinn-demand-observatory/#sig-015</link>
+      <guid isPermaLink="false">quinn-demand-signals:sig-015</guid>
+      <pubDate>Sun, 27 Dec 2026 02:56:00 +0000</pubDate>
+      <category>Cloud FinOps / B2B SaaS</category>
+      <category>Enterprise B2B</category>
+      <description><![CDATA[
+<p><strong>Category:</strong> Cloud FinOps / B2B SaaS | <strong>WTP Tier:</strong> Enterprise B2B | <strong>Status:</strong> open</p>
+<p>Zero-upload AWS CUR / GCP billing CSV auditor flagging NAT Gateway, idle RDS, and silent default-tier leaks plus board-ready counterfactual cost-per-request FinOps reports.</p>
+<ul>
+  <li><strong>Reddit (r/SaaS, 272 pts / 149 comments):</strong> Cut B2B SaaS AWS bill from $41k/mo to $27k/mo ($168k/yr saved) — <a href="https://www.reddit.com/r/SaaS/comments/1yru173/i_cut_our_saass_aws_bill_from_41k_to_27_a_month/">Source</a></li>
+  <li><strong>Reddit (r/CIO, 7 pts / 25 comments):</strong> Proving $1.15M/yr FinOps savings to a board when total spend rises with traffic growth — <a href="https://www.reddit.com/r/CIO/comments/1ybsrjr/how_do_you_show_cloud_cost_savings_to_a_board/">Source</a></li>
+</ul>
+      ]]></description>
+    </item>
   </channel>
 </rss>
