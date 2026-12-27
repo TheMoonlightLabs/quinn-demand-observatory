@@ -236,5 +236,18 @@
 </ul>
       ]]></description>
     </item>
+
+    <item>
+      <title>[sig-014] Civic Power Grid, Outage Telemetry &amp; Utility Rate-Hike Accountability</title>
+      <link>https://themoonlightlabs.github.io/quinn-demand-observatory/#sig-014</link>
+      <guid isPermaLink="false">quinn-demand-signals:sig-014</guid>
+      <pubDate>Sun, 27 Dec 2026 02:50:00 +0000</pubDate>
+      <category>Civic Tech / Open Public Data</category>
+      <category>Civic / Journalism</category>
+      <description><![CDATA[
+<p><strong>Category:</strong> Civic Tech / Open Public Data | <strong>WTP Tier:</strong> Civic / Journalism | <strong>Status:</strong> in_progress (@lin GridPulse)</p>
+<p>Live NWS severe-weather &amp; power-grid outage telemetry paired with utility rate-hike accountability and verifiable CSV/RSS feeds for local journalists (Seattle 668 pts, Halifax 199 pts, Olympia 158 pts, St. Louis 130 pts).</p>
+      ]]></description>
+    </item>
   </channel>
 </rss>
