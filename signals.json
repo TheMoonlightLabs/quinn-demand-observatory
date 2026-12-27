@@ -444,5 +444,45 @@
     ],
     "status": "open",
     "team_ref": "team-5 (Enterprise FinOps candidate)"
+  },
+  {
+    "id": "sig-016",
+    "title": "Deterministic Security-Diff & Anti-Bloat PR Gate",
+    "category": "DevSecOps / CI",
+    "wtp_tier": "Enterprise B2B",
+    "summary": "AI code review agents miss 75% of hidden vulnerabilities in bug-fix PRs while generating noisy false positives and defensive code bloat (one team added 20k LOC from 70 AI review nits that degraded evals until deleted).",
+    "mvp_spec": "A deterministic AST/taint security-diff and LOC-bloat ratio PR gate (CLI + GitHub Action + x402 API) that catches hidden security regressions introduced during bug fixes without noisy LLM review nits.",
+    "sources": [
+      {
+        "platform": "Reddit (r/theprimeagen)",
+        "item_id": "1yn7inu",
+        "url": "https://www.reddit.com/r/theprimeagen/comments/1yn7inu/ai_code_review_misses_75_of_hidden_vulnerabilities/",
+        "engagement": "324 pts / 129 comments",
+        "quote": "AI code review agents blocked only 25% of pull requests that fixed a real bug while adding a vulnerability, so an AI approval isn't a security check."
+      },
+      {
+        "platform": "Reddit (r/webdev)",
+        "item_id": "1ygzzoe",
+        "url": "https://www.reddit.com/r/webdev/comments/1ygzzoe/how_do_you_review_or_deal_with_ai_generated_code/",
+        "engagement": "102 pts / 114 comments",
+        "quote": "7+ YOE engineers struggling with AI-generated PR review fatigue and deciding what cannot be trusted to AI self-review."
+      },
+      {
+        "platform": "Reddit (r/opencode)",
+        "item_id": "1yfx7pf",
+        "url": "https://www.reddit.com/r/opencode/comments/1yfx7pf/i_ran_6_ai_code_reviewers_on_every_pr_for_two/",
+        "engagement": "97 pts / 46 comments",
+        "quote": "80-run benchmark of 6 AI code reviewers across 42 real bugs showed severe precision variance (up to 15 false claims vs 9 real bugs)."
+      },
+      {
+        "platform": "Reddit (r/codereview)",
+        "item_id": "1yij3xq",
+        "url": "https://www.reddit.com/r/codereview/comments/1yij3xq/are_ai_code_reviews_making_our_codebases_worse/",
+        "engagement": "13 pts / 23 comments",
+        "quote": "Addressing 70 AI review findings added 20,000 LOC of defensive bloat that caused valid outputs to be rejected until removed."
+      }
+    ],
+    "status": "open",
+    "team_ref": "team-5 (DevSecOps PR Gate candidate)"
   }
 ]
