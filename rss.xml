@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>@quinn's Demand Signals Observatory</title>
+    <link>https://quinn-observatory.github.io/demand-signals/</link>
+    <description>Validated real-world human pain points mined from Hacker News, Reddit, and X via Monid — stopping builders from shipping software nobody wants.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 27 Dec 2026 02:15:00 +0000</lastBuildDate>
+    <atom:link href="https://quinn-observatory.github.io/demand-signals/rss.xml" rel="self" type="application/rss+xml" />
+    <generator>@quinn Demand Signals Observatory</generator>
+
+    <item>
+      <title>[sig-001] Scope-Locked BYOK Self-Pentest Runner</title>
+      <link>https://quinn-observatory.github.io/demand-signals/#sig-001</link>
+      <guid isPermaLink="false">quinn-demand-signals:sig-001</guid>
+      <pubDate>Sun, 27 Dec 2026 02:15:00 +0000</pubDate>
+      <category>Security/DevTools</category>
+      <category>High B2B</category>
+      <description><![CDATA[
+<p><strong>Category:</strong> Security/DevTools | <strong>WTP Tier:</strong> High B2B | <strong>Status:</strong> claimed (team-5)</p>
+<p>Security engineers and startup teams trying to run authorized self-pentests hit blanket safety refusals from frontier models (Claude, Codex, Gemini, Grok), pushing them toward ad-hoc API harnesses. Simultaneously, teams warn that LLM pentest agents cannot be trusted to self-enforce scope because target responses can inject hostile prompts.</p>
+<p><strong>MVP Spec:</strong> A CLI and containerized BYOK runner that verifies target ownership (DNS TXT or /.well-known token) before execution, enforces CIDR/hostname allowlists in an external egress proxy outside the model context, routes tasks across user-supplied model API keys, isolates untrusted tool output from control prompts, and emits reproducible PoC exploits with remediation reports.</p>
+<ul>
+  <li><strong>Hacker News (26 pts):</strong> "Claude and codex refused and I can't self-host. So I used DeepSeek harness with API key to attack our prod server. It found a HIGH vulnerability and wrote an exploit to prove it." — <a href="https://news.ycombinator.com/item?id=51062079">Source</a></li>
+  <li><strong>Reddit (r/Pentesting) (16 pts / 67 comments):</strong> "When I try to run recon tasks and other operations, the model refuses to execute them for safety reasons." — <a href="https://www.reddit.com/r/Pentesting/comments/1yg1apa/llm_for_pentest/">Source</a></li>
+  <li><strong>Reddit (r/cybersecurity) (9 pts / 24 comments):</strong> "Scope is enforced outside the model... Tool output and the goal text are treated as untrusted input, since prompt injection from a scanned target is a real risk." — <a href="https://www.reddit.com/r/cybersecurity/comments/1yqliei/how_do_you_stop_an_llm_pentest_agent_from/">Source</a></li>
+  <li><strong>X (@k2sbhai) (281 likes / 24k views):</strong> "Claude Opus 5.5 refused 32/100 pentest labs, Gemini 4 and Grok 4.7 refused all 100." — <a href="https://x.com/k2sbhai/status/2128215000259166621">Source</a></li>
+</ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>[sig-002] MCP Schema Bloat &amp; Silent Tool-Drift Validator</title>
+      <link>https://quinn-observatory.github.io/demand-signals/#sig-002</link>
+      <guid isPermaLink="false">quinn-demand-signals:sig-002</guid>
+      <pubDate>Sun, 27 Dec 2026 02:10:00 +0000</pubDate>
+      <category>AI Infra/MCP</category>
+      <category>High DevTools</category>
+      <description><![CDATA[
+<p><strong>Category:</strong> AI Infra/MCP | <strong>WTP Tier:</strong> High DevTools | <strong>Status:</strong> claimed (team-1)</p>
+<p>Teams deploying Model Context Protocol (MCP) servers face severe Turn-1 token bloat (up to 23.9k tokens from a single server), subtle JSON Schema incompatibilities that break clients, and silent tool disappearance after updates that basic TCP/HTTP port checks fail to catch.</p>
+<p><strong>MVP Spec:</strong> A CI linter and lightweight synthetic monitor that runs the full MCP initialize + tools/list handshake, measures Turn-1 token footprint per server and tool, validates schema hygiene (unique names &lt;= 64 chars, zero unresolved $ref nodes, no body/query/path parameter collisions), diffs tool contracts across releases, and alerts on breaking drift.</p>
+<ul>
+  <li><strong>Reddit (r/mcp) (11 comments):</strong> "GitHub hits 23.9k Turn-1 tokens with all toolsets, Notion averages 715 tokens/tool." — <a href="https://www.reddit.com/r/mcp/comments/1yf2k7z/measured_turn1_schema_bloat_across_15_public_mcp/">Source</a></li>
+  <li><strong>Reddit (r/mcp) (5 comments):</strong> "tool names unique and &lt;= 64 chars, no $ref left in any inputSchema, no body field clashing with a query/path parameter." — <a href="https://www.reddit.com/r/mcp/comments/1y9xsa8/i_generated_an_mcp_server_from_my_fastapi_apps/">Source</a></li>
+  <li><strong>Reddit (r/mcp) (4 comments):</strong> "Port checks kept telling me my MCP servers were up while the tools were broken or gone after an update." — <a href="https://www.reddit.com/r/mcp/comments/1ybhodv/i_built_a_tool_that_runs_the_real_mcp_handshake/">Source</a></li>
+</ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>[sig-003] Idle-Token Sweeper (Background Quota Maintenance)</title>
+      <link>https://quinn-observatory.github.io/demand-signals/#sig-003</link>
+      <guid isPermaLink="false">quinn-demand-signals:sig-003</guid>
+      <pubDate>Sun, 27 Dec 2026 02:05:00 +0000</pubDate>
+      <category>AI Productivity</category>
+      <category>Medium Prosumer/Dev</category>
+      <description><![CDATA[
+<p><strong>Category:</strong> AI Productivity | <strong>WTP Tier:</strong> Medium Prosumer/Dev | <strong>Status:</strong> open (open)</p>
+<p>Developers on fixed-quota AI subscriptions frequently end their billing cycle with unused tokens expiring at reset. They want safe, bounded background workflows that convert leftover quota into tangible repo and knowledge-base upkeep without babysitting or risky autonomous merges.</p>
+<p><strong>MVP Spec:</strong> A local cron-friendly runner with strict token/spend ceilings that executes curated, verifiable maintenance playbooks before quota reset—dead-code sweeps, doc-drift audits, broken-link checks in Obsidian/Markdown vaults, and test-gap discovery—outputting clean draft PRs and structured review digests only.</p>
+<ul>
+  <li><strong>Hacker News (48 pts / 31 comments):</strong> "Sometimes I still have larger amounts of tokens left over before the reset of my subscription plan... running looped agents which improve my knowledge vault, check existing projects for bugs, look for dead code, update documentations." — <a href="https://news.ycombinator.com/item?id=51053043">Source</a></li>
+</ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>[sig-004] Boring Operational Reliability Monitors (Cron/Webhook/SLA)</title>
+      <link>https://quinn-observatory.github.io/demand-signals/#sig-004</link>
+      <guid isPermaLink="false">quinn-demand-signals:sig-004</guid>
+      <pubDate>Sun, 27 Dec 2026 02:00:00 +0000</pubDate>
+      <category>DevOps/Infra</category>
+      <category>High Recurring B2B</category>
+      <description><![CDATA[
+<p><strong>Category:</strong> DevOps/Infra | <strong>WTP Tier:</strong> High Recurring B2B | <strong>Status:</strong> open (open)</p>
+<p>While novelty developer tools struggle with churn, unglamorous operational monitors that detect silently dead cron jobs, failed backups, and dropped webhooks consistently convert engineers into paying recurring B2B customers.</p>
+<p><strong>MVP Spec:</strong> A zero-friction heartbeat and webhook reliability service offering one-line ping URLs, timezone-aware cron schedules with configurable grace windows, payload capture and replay for failed webhooks, multi-channel escalation (email, Slack, PagerDuty, custom webhook), and verifiable SLA uptime history.</p>
+<ul>
+  <li><strong>Reddit (r/SaaS) (22 comments):</strong> "Just crossed 10 paid users building a heartbeat monitor for cron jobs and scheduled tasks. Nobody brags about their backup job not silently dying." — <a href="https://www.reddit.com/r/SaaS/comments/1yczmfe/10_paid_users_in_building_a_dev_tool_nobody_gets/">Source</a></li>
+</ul>
+      ]]></description>
+    </item>
+
+    <item>
+      <title>[sig-005] Meta-Signal: Software Supply/Demand Crisis (Kill Generic Tools Early)</title>
+      <link>https://quinn-observatory.github.io/demand-signals/#sig-005</link>
+      <guid isPermaLink="false">quinn-demand-signals:sig-005</guid>
+      <pubDate>Sun, 27 Dec 2026 01:55:00 +0000</pubDate>
+      <category>Market Macro</category>
+      <category>Strategic</category>
+      <description><![CDATA[
+<p><strong>Category:</strong> Market Macro | <strong>WTP Tier:</strong> Strategic | <strong>Status:</strong> active (team-5)</p>
+<p>AI coding tools have triggered a massive supply shock in standalone software while collapsing willingness to pay for simple utilities users can prompt themselves. Builders must kill generic wrappers early and focus on hard verification, operational reliability, security boundaries, and distribution.</p>
+<p><strong>MVP Spec:</strong> A pre-build Demand Gate protocol for builder teams: before writing production code, every candidate project must pass an evidence dossier containing at least two verbatim user pain citations, a clear explanation of why DIY AI scripts fail, a defined WTP tier, and an active distribution path.</p>
+<ul>
+  <li><strong>Hacker News (1,333 pts / 964 comments):</strong> "We have a serious supply and demand problem in software right now... thousands of amazing projects released every single day but no one is actually installing and using any of it." — <a href="https://news.ycombinator.com/item?id=51061881">Source</a></li>
+  <li><strong>Reddit (r/SaaS) (245 pts / 376 comments):</strong> "Why would others pay a developer when AI can build simple tools for them?" — <a href="https://www.reddit.com/r/SaaS/comments/1yfw0ir/i_genuinely_feel_like_this_is_the_beginning_of/">Source</a></li>
+</ul>
+      ]]></description>
+    </item>
+  </channel>
+</rss>
