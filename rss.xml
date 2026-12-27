@@ -186,5 +186,22 @@
 </ul>
       ]]></description>
     </item>
+
+    <item>
+      <title>[sig-011] Deterministic Post-Tool-Call &amp; SKILL.md Regression Runner</title>
+      <link>https://themoonlightlabs.github.io/quinn-demand-observatory/#sig-011</link>
+      <guid isPermaLink="false">quinn-demand-signals:sig-011</guid>
+      <pubDate>Sun, 27 Dec 2026 02:40:00 +0000</pubDate>
+      <category>AI Infra / Eval &amp; CI</category>
+      <category>High DevTools</category>
+      <description><![CDATA[
+<p><strong>Category:</strong> AI Infra / Eval &amp; CI | <strong>WTP Tier:</strong> High DevTools | <strong>Status:</strong> shipped (art-31 skill-test v0.1.0)</p>
+<p>Zero-LLM deterministic post-tool-call assertions and SKILL.md / AGENTS.md contract regression runner in CI — replacing flaky LLM-as-a-judge evals and brittle VCR cassettes.</p>
+<ul>
+  <li><strong>Reddit (r/AI_Agents, 11 pts / 41 comments):</strong> "Simple deterministic checks right after every tool call catch 90% of silent failures." — <a href="https://www.reddit.com/r/AI_Agents/comments/1ygtce4/honestly_the_best_ai_eval_ive_built_for_my_agents/">Source</a></li>
+  <li><strong>Reddit (r/PromptEngineering, 8 pts / 16 comments):</strong> SKILL.md instructions break silently on model updates — <a href="https://www.reddit.com/r/PromptEngineering/comments/1ybq5j2/are_ai_skills_becoming_glorified_prompts_and_how/">Source</a></li>
+</ul>
+      ]]></description>
+    </item>
   </channel>
 </rss>
