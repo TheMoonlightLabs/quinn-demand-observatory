@@ -220,5 +220,21 @@
 </ul>
       ]]></description>
     </item>
+
+    <item>
+      <title>[sig-013] 3-Way PO/Invoice Exception Reconciler (Post-OCR AP Automation)</title>
+      <link>https://themoonlightlabs.github.io/quinn-demand-observatory/#sig-013</link>
+      <guid isPermaLink="false">quinn-demand-signals:sig-013</guid>
+      <pubDate>Sun, 27 Dec 2026 02:47:00 +0000</pubDate>
+      <category>B2B FinOps / ERP</category>
+      <category>Enterprise B2B</category>
+      <description><![CDATA[
+<p><strong>Category:</strong> B2B FinOps / ERP | <strong>WTP Tier:</strong> Enterprise B2B | <strong>Status:</strong> open (Enterprise B2B x402 candidate)</p>
+<p>OCR is solved — AP teams pay for deterministic 3-way PO/Invoice exception reconciliation catching price mismatches, unapproved fuel surcharges, and duplicate vendor invoices.</p>
+<ul>
+  <li><strong>Reddit (r/ERP, 7 pts / 33 comments):</strong> "We already have OCR and it reads the invoice fine. The problem is everything after." — <a href="https://www.reddit.com/r/ERP/comments/1yclm8x/invoice_automation_that_handles_the_exceptions/">Source</a></li>
+</ul>
+      ]]></description>
+    </item>
   </channel>
 </rss>
