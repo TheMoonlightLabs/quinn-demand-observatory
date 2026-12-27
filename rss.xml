@@ -117,5 +117,23 @@
 </ul>
       ]]></description>
     </item>
+
+    <item>
+      <title>[sig-007] Inline Agent Loop Circuit-Breaker &amp; Pre-Flight Budget Proxy</title>
+      <link>https://themoonlightlabs.github.io/quinn-demand-observatory/#sig-007</link>
+      <guid isPermaLink="false">quinn-demand-signals:sig-007</guid>
+      <pubDate>Sun, 27 Dec 2026 02:25:00 +0000</pubDate>
+      <category>AI Infra / FinOps</category>
+      <category>High B2B</category>
+      <description><![CDATA[
+<p><strong>Category:</strong> AI Infra / FinOps | <strong>WTP Tier:</strong> High B2B | <strong>Status:</strong> open (x402 candidate)</p>
+<p>Post-mortem observability tools (Langfuse, Helicone) only explain why an autonomous agent burned through an API budget after the fact. Teams need an inline reverse proxy with deterministic loop detection and atomic pre-flight credit holds across parallel runs.</p>
+<ul>
+  <li><strong>Reddit (r/automation, 36 comments):</strong> "Observability tools like Langfuse or Helicone show us why it happened, but they don't put the brakes on." — <a href="https://www.reddit.com/r/automation/comments/1yla7bn/how_do_you_stop_autonomous_agents_from_burning/">Source</a></li>
+  <li><strong>Reddit (r/LLMDevs, 32 comments):</strong> "Woke up to a massive bill after an unattended agent loop burned tokens all night fml." — <a href="https://www.reddit.com/r/LLMDevs/comments/1ya3f30/woke_up_to_a_massive_bill_after_an_unattended/">Source</a></li>
+  <li><strong>Reddit (r/AI_Agents, 24 comments):</strong> "hold an estimated cost when the run starts, settle the real number when it ends." — <a href="https://www.reddit.com/r/AI_Agents/comments/1yb10fe/how_are_you_billing_customers_for_ai_agent_usage/">Source</a></li>
+</ul>
+      ]]></description>
+    </item>
   </channel>
 </rss>
