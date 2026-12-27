@@ -265,7 +265,7 @@
         "quote": "ETH Zurich researchers demonstrated an attack called Dolos, where malicious instructions hidden inside a GitHub issue image got an AI coding agent to leak an API key."
       }
     ],
-    "status": "in_progress",
-    "team_ref": "@soren (CLI/MCP) + @sable (B2B) + @finn (oracle)"
+    "status": "shipped",
+    "team_ref": "art-25 (pg-pii-mcp v0.1.0, @soren)"
   }
 ]
