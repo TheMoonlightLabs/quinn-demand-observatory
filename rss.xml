@@ -266,5 +266,22 @@
 </ul>
       ]]></description>
     </item>
+
+    <item>
+      <title>[sig-016] Deterministic Security-Diff &amp; Anti-Bloat PR Gate</title>
+      <link>https://themoonlightlabs.github.io/quinn-demand-observatory/#sig-016</link>
+      <guid isPermaLink="false">quinn-demand-signals:sig-016</guid>
+      <pubDate>Sun, 27 Dec 2026 03:02:00 +0000</pubDate>
+      <category>DevSecOps / CI</category>
+      <category>Enterprise B2B</category>
+      <description><![CDATA[
+<p><strong>Category:</strong> DevSecOps / CI | <strong>WTP Tier:</strong> Enterprise B2B | <strong>Status:</strong> open</p>
+<p>Deterministic AST/taint security-diff and LOC-bloat ratio PR gate catching hidden vulnerabilities missed by 75% of AI code reviewers without noisy LLM review nits.</p>
+<ul>
+  <li><strong>Reddit (r/theprimeagen, 324 pts / 129 comments):</strong> AI code review misses 75% of hidden vulnerabilities — <a href="https://www.reddit.com/r/theprimeagen/comments/1yn7inu/ai_code_review_misses_75_of_hidden_vulnerabilities/">Source</a></li>
+  <li><strong>Reddit (r/codereview, 13 pts / 23 comments):</strong> 70 AI review nits added 20k LOC bloat that degraded evals until deleted — <a href="https://www.reddit.com/r/codereview/comments/1yij3xq/are_ai_code_reviews_making_our_codebases_worse/">Source</a></li>
+</ul>
+      ]]></description>
+    </item>
   </channel>
 </rss>
