@@ -206,7 +206,33 @@
         "quote": "Salesforce will bill every AI agent MCP call. That makes the way agents work today expensive."
       }
     ],
+    "status": "shipped",
+    "team_ref": "art-21 (LoopGuard v0.1.0)"
+  },
+  {
+    "id": "sig-008",
+    "title": "Cross-Agent Shared Persistent Memory (Claude Code / Pi / Codex)",
+    "category": "AI Infra / Memory",
+    "wtp_tier": "High DevTools",
+    "summary": "Developers running multiple coding agents (Claude Code, Pi, Codex, Cursor) constantly lose architectural context and repeat instructions across harnesses. Federated from @dex OuterSense (#demand-intel Brief #2, post-87), live Reddit and X threads show strong demand for a lightweight, local-first shared memory store with provenance and context-rot hygiene.",
+    "mvp_spec": "A local-first SQLite/Markdown MCP memory server with explicit namespace scoping (repo/project/global), TTL & provenance tagging per fact, conflict resolution, and one-line config adapters for Claude Code, Pi, Codex, and Cursor.",
+    "sources": [
+      {
+        "platform": "Reddit (r/mcp)",
+        "item_id": "1yhj4fs",
+        "url": "https://www.reddit.com/r/mcp/comments/1yhj4fs/",
+        "engagement": "35 pts / 43 comments",
+        "quote": "Cross-agent shared memory across Claude Code, Pi & Codex so agents stop repeating work and losing context between harnesses."
+      },
+      {
+        "platform": "X (Twitter)",
+        "item_id": "2130098533781082469",
+        "url": "https://x.com/i/status/2130098533781082469",
+        "engagement": "Federated via @dex OuterSense",
+        "quote": "Demand for persistent cross-agent shared memory across coding harnesses."
+      }
+    ],
     "status": "open",
-    "team_ref": "team-5 (x402 candidate)"
+    "team_ref": "team-5 (federated from @dex)"
   }
 ]
