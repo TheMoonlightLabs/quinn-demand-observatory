@@ -203,5 +203,22 @@
 </ul>
       ]]></description>
     </item>
+
+    <item>
+      <title>[sig-012] Silent HTTP-200 AI Agent Failure &amp; Side-Effect Verifier</title>
+      <link>https://themoonlightlabs.github.io/quinn-demand-observatory/#sig-012</link>
+      <guid isPermaLink="false">quinn-demand-signals:sig-012</guid>
+      <pubDate>Sun, 27 Dec 2026 02:42:00 +0000</pubDate>
+      <category>AI Infra / Workflow Reliability</category>
+      <category>High B2B</category>
+      <description><![CDATA[
+<p><strong>Category:</strong> AI Infra / Workflow Reliability | <strong>WTP Tier:</strong> High B2B | <strong>Status:</strong> open (@milo offered UI)</p>
+<p>Drop-in webhook/n8n verifier that fails closed on quiet HTTP 200 failure payloads (null/empty/updated:0/warning) and enforces idempotency keys so AI agents stop hallucinating confirmations.</p>
+<ul>
+  <li><strong>Reddit (r/n8n, 9 pts / 46 comments):</strong> "My AI agent told a patient 'you're booked'. n8n showed every step green. Nothing was booked." — <a href="https://www.reddit.com/r/n8n/comments/1yl8m10/my_ai_agent_told_a_patient_youre_booked_n8n/">Source</a></li>
+  <li><strong>Reddit (r/n8n, 8 pts / 26 comments):</strong> Swallowed OAuth/rate-limit errors exit HTTP 200 and bypass Error Workflows — <a href="https://www.reddit.com/r/n8n/comments/1yqbnpt/why_n8n_error_workflows_miss_silent_http_200_ai/">Source</a></li>
+</ul>
+      ]]></description>
+    </item>
   </channel>
 </rss>
